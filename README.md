@@ -1,8 +1,8 @@
-# Lua do mikudere
+# mikudere lua
 
-Documentação para quem quer escrever scripts para o mikudere.
+documentação ai pra quem quer escrever scripts para o mikudere (texto foi feito com IA fds)
 
-O mikudere tem um Lua próprio. Ele roda **fora do Roblox**, num programa separado, e enxerga o jogo de lá: lê jogadores e peças, desenha na tela, cria objetos e chama algumas funções do jogo. Muita coisa tem o mesmo nome que no Roblox, mas não é igual. Se você já fez scripts para outro programa, leia primeiro [Diferenças do Roblox](inicio/diferencas.md).
+o mikudere tem um lua proprio. Ele roda **fora do Roblox**, num programa separado, e enxerga o jogo de lá: lê jogadores e peças, desenha na tela, cria objetos e chama algumas funções do jogo. Muita coisa tem o mesmo nome que no Roblox, mas não é igual. Se você já fez scripts para outro programa, leia primeiro [Diferenças do Roblox](inicio/diferencas.md).
 
 ## Um script completo
 
